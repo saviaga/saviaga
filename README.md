@@ -4,7 +4,7 @@ I'm a human-centered AI researcher (PhD, Computer Science) studying **LLM behavi
 
 **Featured projects**
 - 🧭 [LLM situational-awareness evidence map](https://github.com/saviaga/llm-situational-awareness-evidence-map): a curated, evidence-graded map of evaluation awareness in LLMs
-- 🛡️ [Multilingual agentic guardrail evaluation](https://github.com/royapakzad/guardrail_agentic): co-designed the English/Spanish social-engineering scenarios ([NeurIPS 2026 workshop paper](https://arxiv.org/abs/2612.02844))
+- 🛡️ [Multilingual agentic guardrail evaluation](https://github.com/royapakzad/guardrail_agentic): co-designed the English/Spanish social-engineering scenarios ([NeurIPS 2026 AI4GOOD workshop paper](https://arxiv.org/abs/2612.02844))
 
 **Selected publications:** CHI 2025 (generative AI coding assistants) · EAAMO 2023 (human-in-the-loop facial verification) · Journal of Online Trust and Safety 2024 (*Burden of Proof*) · [Google Scholar](https://scholar.google.com/citations?user=UwGbNv8AAAAJ)
 
