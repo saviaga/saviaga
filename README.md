@@ -6,7 +6,13 @@ I'm a human-centered AI researcher (PhD, Computer Science) studying **LLM behavi
 - 🧭 [LLM situational-awareness evidence map](https://github.com/saviaga/llm-situational-awareness-evidence-map): a curated, evidence-graded map of evaluation awareness in LLMs
 - 🛡️ [Multilingual agentic guardrail evaluation](https://github.com/royapakzad/guardrail_agentic): co-designed the English/Spanish social-engineering scenarios ([NeurIPS 2026 AI4GOOD workshop paper](https://arxiv.org/abs/2612.02844))
 
-**Selected publications:** CHI 2025 (generative AI coding assistants) · EAAMO 2023 (human-in-the-loop facial verification) · Journal of Online Trust and Safety 2024 (*Burden of Proof*) · [Google Scholar](https://scholar.google.com/citations?user=UwGbNv8AAAAJ)
+**Selected publications**
+- 📄 **CHI 2026**: [Co-Designing Collaborative Generative AI Tools for Freelancers](https://doi.org/10.1145/3772318.3790280)
+- 📄 **CHI 2025**: [The Impact of Generative AI Coding Assistants on Developers Who Are Visually Impaired](https://doi.org/10.1145/3706598.3714008)
+- 📄 **EAAMO 2023**: [Inclusive Portraits: Race-Aware Human-in-the-Loop Technology](https://doi.org/10.1145/3617694.3623235)
+- 📄 **JOTS 2024**: [Burden of Proof: Lessons Learned for Regulators from the Oversight Board's Implementation Work](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UwGbNv8AAAAJ&sortby=pubdate&citation_for_view=UwGbNv8AAAAJ:cFHS6HbyZ2cC)
+
+More on [Google Scholar](https://scholar.google.com/citations?user=UwGbNv8AAAAJ)
 
 **Before:** MIT AI Alignment Summer Research Fellow (2026) · Meta Research Fellow · Data Scientist intern at Twitter Cortex (Civic Integrity)
 
