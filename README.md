@@ -4,7 +4,7 @@ I'm a human-centered AI researcher (PhD, Computer Science) studying **LLM behavi
 
 **Featured projects**
 - 🛡️ [Multilingual agentic guardrail evaluation](https://github.com/royapakzad/guardrail_agentic): co-designed the English/Spanish social-engineering scenarios ([NeurIPS 2026 AI4GOOD workshop paper](https://neurips.cc/virtual/2026/165339))
-- 🌍 **Community contributor**, [Polyglot Battlemode I](https://github.com/OpenEvals/datasets/tree/main/polyglot_battlemode/Nov_2026) (OpenEvals, 2026): rated the Spanish comparisons in a human A/B evaluation of LLM responses across 10 languages
+- 🌍 **Community contributor**, [Polyglot Battlemode I](https://github.com/OpenEvals/datasets/tree/main/polyglot_battlemode/Nov_2026) (OpenEvals, 2026): rated the Spanish comparisons in a human A/B evaluation of responses from 8 LLMs (including GPT, Grok, DeepSeek, Mistral, and Kimi models) across 10 languages
 - 🧭 [LLM situational-awareness evidence map](https://github.com/saviaga/llm-situational-awareness-evidence-map): a curated, evidence-graded map of evaluation awareness in LLMs
 
 **Selected publications**
