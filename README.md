@@ -3,9 +3,9 @@
 I'm a human-centered AI researcher (PhD, Computer Science) studying **LLM behavior, evaluation, and AI safety** through empirical evaluation, behavioral testing, and constraint design, with a focus on multilingual, high-stakes settings. I'm AI Development Lead at Meta's Oversight Board, where I build evaluation frameworks for AI tools and advise on how policy recommendations work in practice.
 
 **Featured projects**
-- 🧭 [LLM situational-awareness evidence map](https://github.com/saviaga/llm-situational-awareness-evidence-map): a curated, evidence-graded map of evaluation awareness in LLMs
 - 🛡️ [Multilingual agentic guardrail evaluation](https://github.com/royapakzad/guardrail_agentic): co-designed the English/Spanish social-engineering scenarios ([NeurIPS 2026 AI4GOOD workshop paper](https://neurips.cc/virtual/2026/165339))
 - 🌍 **Community contributor**, [Polyglot Battlemode I](https://github.com/OpenEvals/datasets/tree/main/polyglot_battlemode/Nov_2026) (OpenEvals, 2026): rated the Spanish comparisons in a human A/B evaluation of LLM responses across 10 languages
+- 🧭 [LLM situational-awareness evidence map](https://github.com/saviaga/llm-situational-awareness-evidence-map): a curated, evidence-graded map of evaluation awareness in LLMs
 
 **Selected publications**
 - 📄 **NeurIPS 2026 AI4GOOD Workshop**: [Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context](https://neurips.cc/virtual/2026/165339)
